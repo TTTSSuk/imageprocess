@@ -1,0 +1,4 @@
+Image count: 9
+Focus data is empty. No valid data to process.
+RSquared: N/A
+Best focus: N/A
